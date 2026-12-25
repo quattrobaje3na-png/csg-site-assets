@@ -1,53 +1,85 @@
 {
  "v": 1,
- "built": "2026-11-23T15:18:49Z",
+ "built": "2026-12-25T05:25:07Z",
  "events": [
   {
-   "name": "Intergalactic Aerospace Expo 2956",
-   "kind": "FREE FLY",
-   "blurb": "Fly over 200 ships free and tour the expo in New Babbage.",
-   "when": "ENDS 27 NOV",
-   "link": "https://robertsspaceindustries.com/enlist?referral=STAR-PTQ3-57MN",
-   "cta": "Play Free",
-   "start": "2026-11-13T16:00:00Z",
-   "end": "2026-11-28T00:00:00Z"
-  },
-  {
-   "name": "Luminalia",
+   "name": "Luminalia 2956",
    "kind": "HOLIDAY EVENT",
-   "blurb": "The festival of lights returns to the 'verse.",
-   "when": "DEC 2026 · DATE TBA",
-   "link": "",
-   "cta": ""
+   "blurb": "Twitch Drops run until January 2. Screenshot contest entries close on January 11.",
+   "when": "ENDS 11 JAN",
+   "link": "/star-citizen-twitch-drops-not-working/",
+   "cta": "Twitch Drops Help",
+   "start": "2026-12-10T16:00:00Z",
+   "end": "2027-01-11T20:00:00Z"
   }
  ],
  "new_this_patch": {
   "cards": [
    {
-    "name": "Anvil Liberator",
-    "sub": "Transporter · Light Carrier",
-    "img": "https://sc-loadout-builder.pages.dev/ship_images/liberator.jpg",
+    "name": "Origin M60",
+    "sub": "Combat interceptor",
+    "img": "https://sc-loadout-builder.pages.dev/fleet-photo/origin-m60-side.webp",
     "href": "/star-citizen-ship-comparison/",
     "placeholder": "NEW SHIP"
    },
    {
-    "name": "Gatac Hyun",
-    "sub": "Generalist",
-    "img": "https://citizen-starter-guide.com/wp-content/uploads/2026/11/gatac-hyun-star-citizen.webp",
-    "href": "/star-citizen-ship-comparison/",
-    "placeholder": "NEW SHIP"
+    "name": "Anvil HM6 Auxilia",
+    "sub": "Combat ground vehicle",
+    "img": "https://sc-loadout-builder.pages.dev/fleet-photo/anvil-hm6-auxilia-side.webp",
+    "href": "/what-fits-in-star-citizen-ships/",
+    "placeholder": "NEW VEHICLE"
    },
    {
-    "name": "RSI Galaxy",
-    "sub": "Multi-Role · Modular",
-    "img": "https://sc-loadout-builder.pages.dev/ship_images/galaxy.jpg",
-    "href": "/star-citizen-ship-comparison/",
-    "placeholder": "NEW SHIP"
+    "name": "Greycat MFC",
+    "sub": "Crafting vehicle",
+    "img": "https://sc-loadout-builder.pages.dev/fleet-photo/greycat-mfc-side.webp",
+    "href": "/what-fits-in-star-citizen-ships/",
+    "placeholder": "NEW VEHICLE"
+   },
+   {
+    "name": "MISC Raptor",
+    "sub": "Cleaning truck",
+    "img": "https://sc-loadout-builder.pages.dev/fleet-photo/misc-raptor-side.webp",
+    "href": "/what-fits-in-star-citizen-ships/",
+    "placeholder": "NEW VEHICLE"
+   },
+   {
+    "name": "MISC Pelican",
+    "sub": "Cargo truck you can earn in game",
+    "img": "https://sc-loadout-builder.pages.dev/fleet-photo/misc-pelican-side.webp",
+    "href": "/misc-pelican-how-to-get-it/",
+    "placeholder": "NEW VEHICLE"
+   },
+   {
+    "name": "Hellion Pistol",
+    "sub": "Energy pistol",
+    "img": "https://sc-loadout-builder.pages.dev/weapons/img/pf59eeafd9.webp",
+    "href": "/star-citizen-fps-weapon-dps-calculator/",
+    "placeholder": "NEW WEAPON"
+   },
+   {
+    "name": "Model-K2 Rifle",
+    "sub": "Ballistic rifle",
+    "img": "https://sc-loadout-builder.pages.dev/weapons/img/p3025d4c41.webp",
+    "href": "/star-citizen-fps-weapon-dps-calculator/",
+    "placeholder": "NEW WEAPON"
+   },
+   {
+    "name": "Verdict LMG",
+    "sub": "Energy LMG",
+    "img": "https://sc-loadout-builder.pages.dev/weapons/img/p32e6ba8d7.webp",
+    "href": "/star-citizen-fps-weapon-dps-calculator/",
+    "placeholder": "NEW WEAPON"
    }
   ],
-  "paints": 19
+  "paints": 39
  },
  "tools": [
+  {
+   "href": "/star-citizen-location-finder/",
+   "label": "Location Finder",
+   "sub": "Every place, mapped and routed"
+  },
   {
    "href": "/what-fits-in-star-citizen-ships/",
    "label": "Fit Checker",
@@ -64,14 +96,14 @@
    "sub": "Best ore locations"
   },
   {
-   "href": "/star-citizen-location-finder/",
-   "label": "Location Finder",
-   "sub": "Every place, mapped and routed"
+   "href": "/star-citizen-wikelo-tracker/",
+   "label": "Wikelo Tracker",
+   "sub": "Every trade and what it costs"
   },
   {
-   "href": "/star-citizen-salvage-material-finder/",
-   "label": "Salvage Material Finder",
-   "sub": "What each wreck pays"
+   "href": "/star-citizen-item-finder/",
+   "label": "Item Finder",
+   "sub": "Where to buy or loot any item"
   },
   {
    "href": "/star-citizen-ship-loadout-builder/",
@@ -79,14 +111,9 @@
    "sub": "DPS, power, components"
   },
   {
-   "href": "/star-citizen-fps-weapon-dps-calculator/",
-   "label": "FPS Weapon DPS",
-   "sub": "Damage per second by range"
-  },
-  {
-   "href": "/star-citizen-ship-weapon-dps/",
-   "label": "Ship Weapon DPS",
-   "sub": "All 177 ship guns ranked"
+   "href": "/star-citizen-contested-zone-timer-ship-list/",
+   "label": "Contested Zone Timer",
+   "sub": "Hangar phases, maps and rewards"
   }
  ]
 }
