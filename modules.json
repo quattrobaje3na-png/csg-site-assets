@@ -1,6 +1,6 @@
 {
  "v": 1,
- "built": "2026-12-25T05:25:07Z",
+ "built": "2026-12-25T16:20:19Z",
  "events": [
   {
    "name": "Luminalia 2956",
@@ -111,9 +111,9 @@
    "sub": "DPS, power, components"
   },
   {
-   "href": "/star-citizen-contested-zone-timer-ship-list/",
-   "label": "Contested Zone Timer",
-   "sub": "Hangar phases, maps and rewards"
+   "href": "/star-citizen-fps-weapon-dps-calculator/",
+   "label": "FPS Weapon Builder",
+   "sub": "Gun DPS and attachments"
   }
  ]
 }
